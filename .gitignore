@@ -1,0 +1,7 @@
+# Salvataggi e ROM: mai nel repository
+*.sav
+*.srm
+*.gba
+
+__pycache__/
+.DS_Store

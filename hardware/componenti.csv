@@ -1,0 +1,15 @@
+sigla,componente,quantita_per_gruppo,note
+U1,Arduino Nano ESP32,1,codice ABX00083
+U2 U3,74HC595 DIP-16,2,più 1 di scorta
+J1,Slot per cartucce GBA a 32 pin,1,ricambio per console; più 1 di scorta
+R1-R4,Resistenza 10 kohm 1/4 W,4,
+C1-C3,Condensatore ceramico 100 nF,3,stampato 104
+,Breadboard da 830 punti,1,
+,Kit di ponticelli rigidi per breadboard,1,collegamenti corti
+,Cavetti maschio-maschio 20 cm,1,striscia arcobaleno da 40
+,Millefori passo 2.54 mm circa 5x7 cm,1,strisciolina per l'adattatore e base per lo slot
+,Strip maschio 1x40 passo 2.54 mm,1,due pezzi da 16
+,Filo sottile 30 AWG,2 m,slot-adattatore
+,Cavo USB-C dati,1,non solo ricarica
+,LED e resistenza 1 kohm,1,"collaudo dei 74HC595, in alternativa al tester"
+,Cartuccia di prova,1 per classe,"originale con Flash da 128 KB: Pokémon Rubino, Zaffiro o Smeraldo"
